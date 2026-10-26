@@ -30,3 +30,8 @@ SELECT character_id, character_name, user_id, current_level_id, class_id
 FROM `character`
 ORDER BY character_id
 ;
+
+
+select user_id, user_name from dnd_workout_system.user where user_name like "e%";
+
+select character_name, user_id from dnd_workout_system.character where class_id = 7 order by user_id;
