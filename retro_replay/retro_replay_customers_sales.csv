@@ -1,0 +1,12 @@
+sale_id,sale_date,customer_name,customer_email,customer_phone,game_name,console,unit_price,discount,cashier,store_location,condition
+S1001,2026-02-01,Alex Morgan,alex.morgan@email.com,208-555-0141,Super Pixel Quest,NES,39.99,0.0,T. Reyes,Boise,Loose
+S1002,2026-02-01,Alex Morgan,alex.morgan@email.com,208-555-0141,Monster Match,Game Boy,24.99,5.0,T. Reyes,Boise,Loose
+S1003,2026-02-02,Jordan Lee,jordan.lee@email.com,208-555-0198,Neon Drift 2,SNES,29.99,0.0,M. Patel,Boise,Loose
+S1004,2026-02-02,Priya Shah,priya.shah@email.com,208-555-0177,Dungeon Byte,Genesis,49.99,0.0,M. Patel,Boise,Loose
+S1005,2026-02-03,Jordan Lee,jordan.lee@email.com,208-555-0198,Laser Harbor,Atari 2600,19.99,0.0,T. Reyes,Nampa,Loose
+S1006,2026-02-03,Sam Carter,sam.carter@email.com,208-555-0182,Super Pixel Quest,Nintendo Entertainment System,59.99,10.0,T. Reyes,Boise,Boxed
+S1007,2026-02-04,Priya Shah,priya.shah@email.com,208-555-0177,Monster Match,Game Boy,44.99,0.0,M. Patel,Nampa,Boxed
+S1008,2026-02-04,Taylor Kim,taylor.kim@email.com,208-555-0166,Neon Drift 2,Super Nintendo,34.99,0.0,M. Patel,Boise,Cart only
+S1009,2026-02-05,Alex Morgan,alex.morgan@email.com,208-555-0141,Dungeon Byte,Sega Genesis,74.99,15.0,T. Reyes,Boise,Boxed
+S1010,2026-02-05,Taylor Kim,taylor.kim@email.com,208-555-0166,Laser Harbor,Atari 2600,29.99,0.0,M. Patel,Boise,Boxed
+S1011,2026-02-06,Sam Carter,sam.carter@email.com,208-555-0182,Metroid,NES,34.99,0.0,T. Reyes,Boise,Loose

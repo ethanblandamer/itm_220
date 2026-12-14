@@ -1,0 +1,13 @@
+inventory_id,game_name,console,condition,quantity_on_hand,shelf_location,reorder_level
+I001,Super Pixel Quest,Nintendo Entertainment System,Loose,3,A1,2
+I002,Super Pixel Quest,Nintendo Entertainment System,Boxed,1,A2,1
+I003,Neon Drift 2,Super Nintendo,Loose,4,B1,2
+I004,Neon Drift 2,Super Nintendo,Cart only,2,B2,1
+I005,Dungeon Byte,Sega Genesis,Boxed,1,C1,1
+I006,Dungeon Byte,Genesis,Loose,2,C2,1
+I007,Monster Match,Game Boy,Loose,5,D1,3
+I008,Monster Match,Game Boy,Boxed,1,D2,1
+I009,Laser Harbor,Atari 2600,Loose,6,E1,2
+I010,Laser Harbor,Atari 2600,Boxed,2,E2,1
+I011,Metroid,Nintendo Entertainment System,Loose,4,F1,2
+I012,Metroid,Nintendo Entertainment System,Boxed,1,F2,1
